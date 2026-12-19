@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "spotifyremote",
+  "version": "${version}",
+  "name": "Spotify Remote",
+  "description": "Control Spotify (play/pause, next, previous) from inside Minecraft.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.spotifyremote.SpotifyRemoteClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
